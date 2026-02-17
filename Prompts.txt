@@ -1,0 +1,32 @@
+Prompts used during development of Assignment 1 — Native Durable Execution Engine (Java)
+========================================================================================
+
+1. "Explain the durable execution pattern used by Temporal and DBOS. How does
+   memoising step results in a database enable crash recovery without re-running
+   completed side effects?"
+
+2. "Design a Java library for durable workflow execution with:
+   - A WorkflowContext class wrapping a SQLite connection and workflow ID
+   - A generic step(String id, Callable<T> fn) method
+   What SQLite PRAGMA settings prevent SQLITE_BUSY errors under concurrent writes?"
+
+3. "What is the Zombie Step problem in durable execution systems, and how do
+   atomic DB transactions mitigate it? Does the step function need to be idempotent?"
+
+4. "Implement an AtomicLong logical clock in Java to generate unique step_key values
+   for steps inside loops, even when the same string id is reused across iterations."
+
+5. "How do ReentrantLock and AtomicLong together make WorkflowContext thread-safe
+   when multiple CompletableFutures call ctx.step() simultaneously?"
+
+6. "Write JUnit 5 tests for a Java durable engine covering:
+   (a) memoisation across two WorkflowContext opens with the same workflowId,
+   (b) failed step not persisted so it retries,
+   (c) 20 parallel steps via virtual threads without DB corruption,
+   (d) loop replay correctness with 5 iterations sharing the same id."
+
+7. "Implement a 4-step Employee Onboarding workflow in Java using CompletableFuture
+   for steps 2 and 3 in parallel, with a crash-simulation mechanism using System.exit(2)."
+
+8. "Write a CLI main class that accepts --crash-after and --id arguments, runs the
+   onboarding workflow, and prints the result or error clearly."

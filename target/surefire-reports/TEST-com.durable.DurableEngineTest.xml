@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.1" name="com.durable.DurableEngineTest" time="1.347" tests="6" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\sivak\Downloads\files (1)\assignment1-durable-engine\proj1\target\test-classes;C:\Users\sivak\Downloads\files (1)\assignment1-durable-engine\proj1\target\classes;C:\Users\sivak\.m2\repository\org\xerial\sqlite-jdbc\3.46.0.0\sqlite-jdbc-3.46.0.0.jar;C:\Users\sivak\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar;C:\Users\sivak\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar;C:\Users\sivak\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar;C:\Users\sivak\.m2\repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;C:\Users\sivak\.m2\repository\ch\qos\logback\logback-classic\1.5.6\logback-classic-1.5.6.jar;C:\Users\sivak\.m2\repository\ch\qos\logback\logback-core\1.5.6\logback-core-1.5.6.jar;C:\Users\sivak\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.3\junit-jupiter-5.10.3.jar;C:\Users\sivak\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.3\junit-jupiter-api-5.10.3.jar;C:\Users\sivak\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\sivak\.m2\repository\org\junit\platform\junit-platform-commons\1.10.3\junit-platform-commons-1.10.3.jar;C:\Users\sivak\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\sivak\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.3\junit-jupiter-params-5.10.3.jar;C:\Users\sivak\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.3\junit-jupiter-engine-5.10.3.jar;C:\Users\sivak\.m2\repository\org\junit\platform\junit-platform-engine\1.10.3\junit-platform-engine-1.10.3.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-25\bin"/>
+    <property name="sun.java.command" value="C:\Users\sivak\AppData\Local\Temp\surefire2695282624652346245\surefirebooter-20260217122039643_3.jar C:\Users\sivak\AppData\Local\Temp\surefire2695282624652346245 2026-02-17T12-20-39_485-jvmRun1 surefire-20260217122039643_1tmp surefire_0-20260217122039643_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\sivak\Downloads\files (1)\assignment1-durable-engine\proj1\target\test-classes;C:\Users\sivak\Downloads\files (1)\assignment1-durable-engine\proj1\target\classes;C:\Users\sivak\.m2\repository\org\xerial\sqlite-jdbc\3.46.0.0\sqlite-jdbc-3.46.0.0.jar;C:\Users\sivak\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar;C:\Users\sivak\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar;C:\Users\sivak\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar;C:\Users\sivak\.m2\repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;C:\Users\sivak\.m2\repository\ch\qos\logback\logback-classic\1.5.6\logback-classic-1.5.6.jar;C:\Users\sivak\.m2\repository\ch\qos\logback\logback-core\1.5.6\logback-core-1.5.6.jar;C:\Users\sivak\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.3\junit-jupiter-5.10.3.jar;C:\Users\sivak\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.3\junit-jupiter-api-5.10.3.jar;C:\Users\sivak\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\sivak\.m2\repository\org\junit\platform\junit-platform-commons\1.10.3\junit-platform-commons-1.10.3.jar;C:\Users\sivak\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\sivak\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.3\junit-jupiter-params-5.10.3.jar;C:\Users\sivak\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.3\junit-jupiter-engine-5.10.3.jar;C:\Users\sivak\.m2\repository\org\junit\platform\junit-platform-engine\1.10.3\junit-platform-engine-1.10.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\sivak"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-25"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\sivak\Downloads\files (1)\assignment1-durable-engine\proj1"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\sivak\AppData\Local\Temp\surefire2695282624652346245\surefirebooter-20260217122039643_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.1+8-LTS-27"/>
+    <property name="user.name" value="sivak"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\sivak\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\sivak\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.1"/>
+    <property name="user.dir" value="C:\Users\sivak\Downloads\files (1)\assignment1-durable-engine\proj1"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-25\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Apache\apache-maven-3.9.9\bin;C:\Users\sivak\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\sivak\bin;C:\Users\sivak\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\sivak\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\Python312\Scripts;C:\Program Files\Python312;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Git\cmd;C:\Program Files\nodejs;C:\ProgramData\chocolatey\bin;C:\Users\sivak\AppData\Local\Programs\Python\Python314\Scripts;C:\Users\sivak\AppData\Local\Programs\Python\Python314;C:\Users\sivak\AppData\Local\Microsoft\WindowsApps;C:\Users\sivak\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\sivak\AppData\Roaming\npm;C:\Program Files\PostgreSQL\18\bin;C:\Program Files\PostgreSQL\18\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin;C:\Users\sivak\AppData\Local\Programs\Python\Launcher;C:\Users\sivak\AppData\Local\Programs\Python\Python314\Scripts;C:\Users\sivak\AppData\Local\Programs\Python\Python314;C:\Users\sivak\AppData\Local\Microsoft\WindowsApps;C:\Users\sivak\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\sivak\AppData\Roaming\npm;C:\Program Files\PostgreSQL\18\bin;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="25.0.1+8-LTS-27"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="stepFunctionCalledExactlyOnceAcrossRestarts" classname="com.durable.DurableEngineTest" time="0.469">
+    <system-out><![CDATA[12:20:40.796 [main] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE greet:seq=1 [wf-memo]
+12:20:40.806 [main] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   greet:seq=1 [wf-memo]
+12:20:40.817 [main] INFO com.durable.engine.WorkflowContext -- [engine] REPLAY  greet:seq=1 [wf-memo]
+]]></system-out>
+  </testcase>
+  <testcase name="failedStepNotPersistedSoItRetries" classname="com.durable.DurableEngineTest" time="0.02">
+    <system-out><![CDATA[12:20:40.885 [main] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE flaky:seq=1 [wf-fail]
+12:20:40.889 [main] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE flaky:seq=1 [wf-fail]
+12:20:40.895 [main] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   flaky:seq=1 [wf-fail]
+]]></system-out>
+  </testcase>
+  <testcase name="concurrentStepsAreThreadSafe" classname="com.durable.DurableEngineTest" time="0.038">
+    <system-out><![CDATA[12:20:40.910 [virtual-48] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=1 [wf-concurrent]
+12:20:40.913 [virtual-56] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=9 [wf-concurrent]
+12:20:40.911 [virtual-51] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=4 [wf-concurrent]
+12:20:40.912 [virtual-52] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=5 [wf-concurrent]
+12:20:40.912 [virtual-55] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=8 [wf-concurrent]
+12:20:40.912 [virtual-53] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=6 [wf-concurrent]
+12:20:40.911 [virtual-46] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=2 [wf-concurrent]
+12:20:40.911 [virtual-50] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=3 [wf-concurrent]
+12:20:40.913 [virtual-59] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=12 [wf-concurrent]
+12:20:40.918 [virtual-56] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=9 [wf-concurrent]
+12:20:40.919 [virtual-51] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=4 [wf-concurrent]
+12:20:40.919 [virtual-61] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=11 [wf-concurrent]
+12:20:40.919 [virtual-60] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=10 [wf-concurrent]
+12:20:40.920 [virtual-63] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=13 [wf-concurrent]
+12:20:40.920 [virtual-62] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=14 [wf-concurrent]
+12:20:40.921 [virtual-64] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=15 [wf-concurrent]
+12:20:40.921 [virtual-67] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=17 [wf-concurrent]
+12:20:40.921 [virtual-65] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=16 [wf-concurrent]
+12:20:40.922 [virtual-66] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=18 [wf-concurrent]
+12:20:40.922 [virtual-58] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=19 [wf-concurrent]
+12:20:40.922 [virtual-57] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=20 [wf-concurrent]
+12:20:40.922 [virtual-54] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE parallel-step:seq=7 [wf-concurrent]
+12:20:40.923 [virtual-48] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=1 [wf-concurrent]
+12:20:40.923 [virtual-52] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=5 [wf-concurrent]
+12:20:40.923 [virtual-55] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=8 [wf-concurrent]
+12:20:40.924 [virtual-53] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=6 [wf-concurrent]
+12:20:40.924 [virtual-46] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=2 [wf-concurrent]
+12:20:40.925 [virtual-50] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=3 [wf-concurrent]
+12:20:40.925 [virtual-59] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=12 [wf-concurrent]
+12:20:40.925 [virtual-61] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=11 [wf-concurrent]
+12:20:40.926 [virtual-60] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=10 [wf-concurrent]
+12:20:40.926 [virtual-63] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=13 [wf-concurrent]
+12:20:40.927 [virtual-62] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=14 [wf-concurrent]
+12:20:40.927 [virtual-64] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=15 [wf-concurrent]
+12:20:40.928 [virtual-67] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=17 [wf-concurrent]
+12:20:40.928 [virtual-65] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=16 [wf-concurrent]
+12:20:40.929 [virtual-66] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=18 [wf-concurrent]
+12:20:40.930 [virtual-58] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=19 [wf-concurrent]
+12:20:40.930 [virtual-57] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=20 [wf-concurrent]
+12:20:40.931 [virtual-54] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   parallel-step:seq=7 [wf-concurrent]
+]]></system-out>
+  </testcase>
+  <testcase name="loopStepsGetUniqueSequenceKeysAndReplay" classname="com.durable.DurableEngineTest" time="0.03">
+    <system-out><![CDATA[12:20:40.949 [main] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE loop-step:seq=1 [wf-loop]
+12:20:40.954 [main] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   loop-step:seq=1 [wf-loop]
+12:20:40.955 [main] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE loop-step:seq=2 [wf-loop]
+12:20:40.955 [main] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   loop-step:seq=2 [wf-loop]
+12:20:40.955 [main] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE loop-step:seq=3 [wf-loop]
+12:20:40.956 [main] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   loop-step:seq=3 [wf-loop]
+12:20:40.956 [main] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE loop-step:seq=4 [wf-loop]
+12:20:40.957 [main] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   loop-step:seq=4 [wf-loop]
+12:20:40.958 [main] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE loop-step:seq=5 [wf-loop]
+12:20:40.958 [main] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   loop-step:seq=5 [wf-loop]
+12:20:40.969 [main] INFO com.durable.engine.WorkflowContext -- [engine] REPLAY  loop-step:seq=1 [wf-loop]
+12:20:40.969 [main] INFO com.durable.engine.WorkflowContext -- [engine] REPLAY  loop-step:seq=2 [wf-loop]
+12:20:40.970 [main] INFO com.durable.engine.WorkflowContext -- [engine] REPLAY  loop-step:seq=3 [wf-loop]
+12:20:40.970 [main] INFO com.durable.engine.WorkflowContext -- [engine] REPLAY  loop-step:seq=4 [wf-loop]
+12:20:40.970 [main] INFO com.durable.engine.WorkflowContext -- [engine] REPLAY  loop-step:seq=5 [wf-loop]
+]]></system-out>
+  </testcase>
+  <testcase name="fullOnboardingWorkflowCompletes" classname="com.durable.DurableEngineTest" time="0.727">
+    <system-out><![CDATA[12:20:40.978 [main] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE create-hr-record:seq=1 [wf-onboarding]
+12:20:40.979 [main] INFO com.durable.workflow.OnboardingWorkflow -- [onboarding] Step 1: Creating HR record for Test User...
+12:20:41.179 [main] INFO com.durable.workflow.OnboardingWorkflow -- [onboarding] HR record created: HR-TEST-001-1771311041179
+12:20:41.230 [main] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   create-hr-record:seq=1 [wf-onboarding]
+12:20:41.234 [virtual-82] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE provision-laptop:seq=2 [wf-onboarding]
+12:20:41.235 [virtual-82] INFO com.durable.workflow.OnboardingWorkflow -- [onboarding] Step 2: Provisioning laptop for Test User...
+12:20:41.234 [virtual-83] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE provision-access:seq=3 [wf-onboarding]
+12:20:41.235 [virtual-83] INFO com.durable.workflow.OnboardingWorkflow -- [onboarding] Step 3: Provisioning access for Test User (Intern)...
+12:20:41.491 [virtual-83] INFO com.durable.workflow.OnboardingWorkflow -- [onboarding] Access token: TOKEN-TEST-001-Intern
+12:20:41.493 [virtual-83] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   provision-access:seq=3 [wf-onboarding]
+12:20:41.536 [virtual-82] INFO com.durable.workflow.OnboardingWorkflow -- [onboarding] Laptop provisioned: LAPTOP-TEST-001
+12:20:41.538 [virtual-82] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   provision-laptop:seq=2 [wf-onboarding]
+12:20:41.539 [main] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE send-welcome-email:seq=4 [wf-onboarding]
+12:20:41.539 [main] INFO com.durable.workflow.OnboardingWorkflow -- [onboarding] Step 4: Sending welcome email to test@example.com...
+12:20:41.691 [main] INFO com.durable.workflow.OnboardingWorkflow -- [onboarding] Welcome email sent to test@example.com
+12:20:41.692 [main] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   send-welcome-email:seq=4 [wf-onboarding]
+]]></system-out>
+  </testcase>
+  <testcase name="workflowRunnerOpensAndClosesContext" classname="com.durable.DurableEngineTest" time="0.017">
+    <system-out><![CDATA[12:20:41.707 [main] INFO com.durable.engine.WorkflowRunner -- === WorkflowRunner starting: id=wf-runner-test db=/tmp/durable_test_1771311040403.db
+12:20:41.711 [main] INFO com.durable.engine.WorkflowContext -- [engine] EXECUTE runner-step:seq=1 [wf-runner-test]
+12:20:41.715 [main] INFO com.durable.engine.WorkflowContext -- [engine] SAVED   runner-step:seq=1 [wf-runner-test]
+12:20:41.716 [main] INFO com.durable.engine.WorkflowRunner -- === WorkflowRunner completed: id=wf-runner-test
+]]></system-out>
+  </testcase>
+</testsuite>
